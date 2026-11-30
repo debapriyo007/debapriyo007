@@ -11,7 +11,7 @@ debu@21: ~/readme $ fastfetch
 <table>
   <tr>
     <td valign="top" width="260">
-      <img src="/Users/debapriyodas/Desktop/GitHub/debapriyo007/assests/luffy_git1.gif" alt="Hokage" width="250" height="395"/>
+      <img src="https://raw.githubusercontent.com/debapriyo007/debapriyo007/refs/heads/main/assests/luffy_git1.gif" alt="Hokage" width="250" height="395"/>
     </td>
     <td valign="top">
 
