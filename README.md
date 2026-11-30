@@ -11,7 +11,7 @@ debu@21: ~/readme $ fastfetch
 <table>
   <tr>
     <td valign="top" width="260">
-      <img src="https://raw.githubusercontent.com/debapriyo007/debapriyo007/refs/heads/main/assests/hokage.gif" alt="Hokage" width="250" height="355"/>
+      <img src="assests/Luffy_gif.png" alt="Hokage" width="250" height="395"/>
     </td>
     <td valign="top">
 
@@ -27,10 +27,10 @@ learning: spring boot, react, python
 reading: overflow & docs
 locations: wb, india
 hobbies: programming, gaming, anime/manga, music
-song: Kendrick Lamar - HUMBLE
+song: The Game - DREAMS
 favorite.game: cricket
-favorite.anime: aot
-anime.character: Levi Ackerman
+favorite.anime: aot, one piece
+anime.character: Levi Ackerman, Ace
 fun.fact: I debug better at night
 quote: "Give up on your dreams and die." – Levi Ackerman
 
